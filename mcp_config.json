@@ -1,0 +1,35 @@
+{
+  "mcp_config": {
+    "blog_feeds": [
+      {
+        "name": "Personal Blog",
+        "url": "",
+        "enabled": false
+      },
+      {
+        "name": "Medium",
+        "url": "https://medium.com/@mike1936/feed",
+        "enabled": false
+      },
+      {
+        "name": "Dev.to",
+        "url": "https://dev.to/feed/mike1936",
+        "enabled": false
+      }
+    ],
+    "update_schedule": "0 */6 * * *",
+    "max_posts": 5,
+    "auto_commit": true,
+    "commit_message_template": "🔄 Update blog posts via MCP integration"
+  },
+  "github_config": {
+    "username": "mike1936",
+    "repository": "mike1936",
+    "branch": "main"
+  },
+  "display_config": {
+    "show_descriptions": true,
+    "date_format": "YYYY-MM-DD",
+    "max_title_length": 80
+  }
+}
