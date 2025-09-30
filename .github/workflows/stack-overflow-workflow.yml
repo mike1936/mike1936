@@ -1,17 +1,25 @@
-name: Latest stack overflow activity
+name: Latest Stack Overflow Activity
+
 on:
   schedule:
-    # Runs every hour, on the hour
-    - cron: '0 * * * *'
+    # Runs every 12 hours
+    - cron: '0 */12 * * *'
+  workflow_dispatch:
 
 jobs:
   update-readme-with-stack-overflow:
-    name: Update this repo's README with latest activity from StackOverflow
+    name: Update README with latest StackOverflow activity
     runs-on: ubuntu-latest
+    
     steps:
-      - uses: actions/checkout@v2
-      - uses: gautamkrishnar/blog-post-workflow@master
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        
+      - name: Update StackOverflow activity
+        uses: gautamkrishnar/blog-post-workflow@v1
         with:
           comment_tag_name: "STACKOVERFLOW"
-          commit_message: "Updated readme with the latest stackOverflow data"
+          commit_message: "🔄 Updated README with latest StackOverflow activity"
           feed_list: "https://stackoverflow.com/feeds/user/9813101"
+          max_post_count: 6
+          template: "$newline- [$title]($url)"
