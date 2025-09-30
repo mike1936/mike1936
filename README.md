@@ -68,6 +68,7 @@
 ## 📝 Latest Blog Posts
 
 <!-- MCP-BLOG-START -->
+- [Test Blog Post](https://example.com/test) - Testing the MCP integration system
 - [My Latest Project: Modern GitHub Profile](https://github.com/mike1936/mike1936) - Showcasing a modernized GitHub profile with MCP integration
 <!-- MCP-BLOG-END -->
 
